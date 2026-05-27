@@ -1,0 +1,11 @@
+*.conf
+*.bat
+*.log
+.env
+secrets/
+logs/
+tmp/
+
+!examples/
+!examples/example.conf
+!examples/example-routes.bat
